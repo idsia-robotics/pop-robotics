@@ -1,0 +1,20 @@
+<div class="news-card">
+  <div class="news-card-main">
+    <div class="news-card-meta">
+      <span class="news-card-date">{{ include.card.date }}</span>
+      {% if include.card.tag %}<span class="news-card-tag news-card-tag--{{ include.card.tag | downcase }}">{{ include.card.tag }}</span>{% endif %}
+    </div>
+    <div class="news-card-text">
+      {% comment %} prefix site-internal links ("/publications/") with the baseurl {% endcomment %}
+      {% assign base_href = 'href="' | append: site.baseurl | append: '/' %}
+      {{ include.card.body | markdownify | replace: 'href="/', base_href }}
+    </div>
+  </div>
+  {% if include.card.image %}
+  <div class="news-card-thumb">
+    <a href="{{ include.card.image | relative_url }}" target="_blank" rel="noopener noreferrer">
+      <img src="{{ include.card.image | relative_url }}" alt="">
+    </a>
+  </div>
+  {% endif %}
+</div>

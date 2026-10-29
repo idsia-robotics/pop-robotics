@@ -1,0 +1,16 @@
+_site
+.sass-cache
+.jekyll-cache
+.jekyll-metadata
+vendor
+.DS_Store
+_tools/jekyll.log
+.bundle
+.claude
+CLAUDE.md
+
+# Press page: kept locally, not published until ready
+_data/press.yml
+_includes/press_card.html
+_pages/press.md
+assets/images/press/

@@ -1,0 +1,29 @@
+{% assign has_image = false %}{% if include.pub.image and include.pub.image != "" %}{% assign has_image = true %}{% endif %}
+<div class="pub-entry{% if has_image %} pub-entry--with-image{% endif %}" id="{{ include.pub.title | slugify }}">
+  {% if has_image %}
+  <a class="pub-thumb" href="{{ include.pub.image | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ include.pub.image | relative_url }}" alt="">
+  </a>
+  {% endif %}
+  <div class="pub-body">
+  <p class="pub-info">
+    <strong>{{ include.pub.title }}</strong><br>
+    <span class="pub-secondary">{{ include.pub.authors }}</span><br>
+    <span class="pub-secondary">{{ include.pub.venue }}, {{ include.pub.year }}.</span>
+  </p>
+  {% if include.pub.pdf and include.pub.pdf != "" or include.pub.video and include.pub.video != "" or include.pub.code and include.pub.code != "" or include.pub.doi and include.pub.doi != "" or include.pub.bib and include.pub.bib != "" or include.pub.award and include.pub.award != "" %}
+  <div class="pub-links">
+    {% if include.pub.pdf and include.pub.pdf != "" %}<a href="{{ include.pub.pdf }}" target="_blank" rel="noopener noreferrer" class="pub-link" title="PDF"><i class="fa fa-file-pdf-o"></i>PDF</a>{% endif %}
+    {% if include.pub.video and include.pub.video != "" %}<a href="{{ include.pub.video }}" target="_blank" rel="noopener noreferrer" class="pub-link" title="Video"><i class="fa fa-youtube-play"></i>Video</a>{% endif %}
+    {% if include.pub.code and include.pub.code != "" %}<a href="{{ include.pub.code }}" target="_blank" rel="noopener noreferrer" class="pub-link" title="Code"><i class="fa fa-github"></i>Code</a>{% endif %}
+    {% if include.pub.doi and include.pub.doi != "" %}<a href="{{ include.pub.doi }}" target="_blank" rel="noopener noreferrer" class="pub-link" title="DOI"><i class="fa fa-link"></i>DOI</a>{% endif %}
+    {% if include.pub.bib and include.pub.bib != "" %}<label for="pub-bib-toggle-{{ include.idx }}" class="pub-link pub-bib-toggle" title="BibTeX"><i class="fa fa-file-text-o"></i>BibTeX</label>{% endif %}
+    {% if include.pub.award and include.pub.award != "" %}<span class="pub-award"><i class="fa fa-trophy"></i>{{ include.pub.award }}</span>{% endif %}
+  </div>
+  {% endif %}
+  {% if include.pub.bib and include.pub.bib != "" %}
+  <input type="checkbox" id="pub-bib-toggle-{{ include.idx }}" class="visually-hidden pub-bib-checkbox">
+  <pre class="pub-bib-block">{{ include.pub.bib }}</pre>
+  {% endif %}
+  </div>
+</div>

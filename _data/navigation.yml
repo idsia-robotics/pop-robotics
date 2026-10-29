@@ -1,0 +1,8 @@
+main:
+  - title: "Publications"
+    url: "/publications"
+  - title: "Research"
+    url: "/research"
+  # Press page hidden until ready (also set published: true in _pages/press.md)
+  # - title: "Press"
+  #   url: "/press"

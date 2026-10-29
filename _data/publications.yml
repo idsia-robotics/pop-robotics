@@ -1,0 +1,236 @@
+# Ordered within each year as listed; newest year is shown first automatically.
+# Leave pdf/video/code/bib blank to hide that link. award is optional too.
+# image is optional: a thumbnail path, e.g. /assets/images/publications/<file>.png
+
+- year: 2027
+  authors: "S. Proia, L. Capra, O. Celiktutan, A. Coppari, F. Favali, C. Palmero, S. Arreghini, A. Paolillo, K. Pasupathipillai, D. Petrak, M. Piazzola, M. Quamara, V. Schmuck, T. Tran, L. Viganò, V. Villani, L. Sabattini"
+  title: "Towards Socially Acceptable XR Agents: A Modular Approach for User Interaction"
+  venue: "International Journal of Human-Computer Studies"
+  award: ""
+  image: "/assets/images/publications/Proia_ijhcs_2027.png"
+  pdf: "https://www.sciencedirect.com/science/article/pii/S1071581926001825/pdfft"
+  video: ""
+  code: ""
+  doi: "https://doi.org/10.1016/j.ijhcs.2026.103907"
+  bib: |
+    @article{Proia:ijhcs:2027,
+      title = {Towards socially acceptable {XR} agents: {A} modular approach for user interaction},
+      volume = {217},
+      journal = {International Journal of Human-Computer Studies},
+      author = {Proia, Silvia and Capra, Luca and Celiktutan, Oya and Coppari, Andrea and Favali, Filippo and Palmero, Cristina and Arreghini, Simone and Paolillo, Antonio and Pasupathipillai, Kanthavel and Petrak, Dominic and Piazzola, Marco and Quamara, Megha and Schmuck, Viktor and Tran, Thy and Viganò, Luca and Villani, Valeria and Sabattini, Lorenzo},
+      year = {2027},
+      pages = {103907},
+    }
+
+- year: 2026
+  authors: "A. Paolillo, P. Robuffo Giordano, F. Chaumette, M. Saveriano"
+  title: "Enhanced Kinematic Control of Robots Via Large Projection-Based Task Prioritization"
+  venue: "IEEE Robotics and Automation Letters"
+  award: ""
+  image: "/assets/images/publications/Paolillo_ral_2026.png"
+  pdf: "https://hal.science/hal-05762231/document"
+  video: "https://www.youtube.com/watch?v=nsUWz1EMC98"
+  code: ""
+  doi: "https://doi.org/10.1109/LRA.2026.3739666"
+  bib: |
+    @ARTICLE{Paolillo:ral:2026,
+      author={Paolillo, Antonio and Giordano, Paolo Robuffo and Chaumette, François and Saveriano, Matteo},
+      journal={IEEE Robotics and Automation Letters},
+      title={Enhanced Kinematic Control of Robots Via Large Projection-Based Task Prioritization},
+      year={2026},
+      volume={11},
+      number={11},
+      pages={13437-13444},
+    }
+
+- year: 2026
+  authors: "S. Arreghini, M. Nava, N. Carlotti, A. Paolillo, A. Giusti"
+  title: "Factorized Spatio-Temporal Convolutions for Human Pose Estimation from Planar Lidar"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  award: ""
+  image: "/assets/images/publications/Arreghini_iros_2026.png"
+  pdf: "https://arxiv.org/pdf/2607.21309"
+  video: "https://youtu.be/Ay7KMmk-ESA?si=ak3Wq9zV-tsxjLtd"
+  code: ""
+  doi: ""
+  bib: |
+    @inproceedings{Arreghini:iros:2026,
+      author = {S. Arreghini and M. Nava and N. Carlotti and A. Paolillo and A. Giusti},
+      title = {Factorized Spatio-Temporal Convolutions for Human Pose Estimation from Planar Lidar},
+      booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems},
+      pages = {--},
+      year = {2026},
+    }
+
+- year: 2026
+  authors: "S. Arreghini, A. Giusti, A. Bordini, E. Ferrara, G. Fulgoni, A. Paolillo"
+  title: "Towards Real-World Applications with an Autonomous Powered Wheelchair"
+  venue: "International Workshop on Human-Friendly Robotics"
+  award: ""
+  image: "/assets/images/publications/Arreghini_hfr_2026.png"
+  pdf: "https://arxiv.org/pdf/2607.06383"
+  video: "https://www.youtube.com/watch?v=LVAix_Qx7bM"
+  code: ""
+  doi: ""
+  bib: |
+    @inproceedings{Arreghini:hfr:2026,
+      title={Towards Real-World Applications with an Autonomous Powered Wheelchair},
+      author={S. Arreghini and A. Giusti and A. Bordini and E. Ferrara and G. Fulgoni and A. Paolillo},
+      booktitle={International Workshop on Human Friendly Robotics},
+      pages={--},
+      year={2026}
+    }
+
+- year: 2026
+  authors: "S. Dedo, D. Frova, A. Paolillo, M. Landoni"
+  title: "Cuteness Under the Skin: Exploring Child-Robot Interaction in Classrooms"
+  venue: "International Workshop on Human-Friendly Robotics"
+  award: ""
+  image: "/assets/images/publications/Dedo_hfr_2026.png"
+  pdf: "https://www.researchgate.net/publication/410777646_Cuteness_Under_the_Skin_Exploring_Child-Robot_Interaction_in_Classrooms"
+  video: ""
+  code: ""
+  doi: ""
+  bib: |
+    @inproceedings{Dedo:hfr:2026,
+      title={Cuteness Under the Skin: Exploring Child-Robot Interaction in Classrooms},
+      author={S. Ded\`{o} and D. Frova and A. Paolillo and M. Landoni},
+      booktitle={International Workshop on Human Friendly Robotics},
+      pages={--},
+      year={2026}
+    }
+
+- year: 2026
+  authors: "S. Arreghini, C. Iani, A. Giusti, V. Villani, L. Sabattini, A. Paolillo"
+  title: "Exploring Human-Robot Collaboration: Analysis of Interaction Modalities in Challenging Tasks"
+  venue: "IFAC World Congress"
+  award: ""
+  image: "/assets/images/publications/Arreghini_ifac_2026.png"
+  pdf: "https://arxiv.org/pdf/2605.13380"
+  video: "https://www.youtube.com/watch?v=rl3bUhVjC08"
+  code: ""
+  doi: ""
+  bib: |
+    @inproceedings{Arreghini:ifac:2026,
+      author    = {S. Arreghini and C. Iani and A. Giusti and V. Villani and L. Sabattini and A. Paolillo},
+      title     = {Exploring Human-Robot Collaboration: Analysis of Interaction Modalities in Challenging Tasks},
+      booktitle = {IFAC World Congress},
+      year      = {2026},
+      pages     = {---},
+    }
+
+- year: 2026
+  authors: "S. Arreghini, N. Carlotti, M. Nava, A. Paolillo, A. Giusti"
+  title: "Sixth-Sense: Self-Supervised Learning of Spatial Awareness of Humans from a Planar Lidar"
+  venue: "IEEE International Conference on Advanced Robotics and Its Social Impacts"
+  award: "Best Paper Award, Robotics Innovation"
+  image: "/assets/images/publications/Arreghini_arso_2026.png"
+  pdf: "https://arxiv.org/pdf/2502.21029"
+  video: "https://www.youtube.com/watch?v=Wlw-mB84FPk"
+  code: "https://github.com/idsia-robotics/sixth_sense_lhpe"
+  doi: ""
+  bib: |
+    @inproceedings{Arreghini:arso:2026,
+      author = {S. Arreghini and N. Carlotti and M. Nava and A. Paolillo and A. Giusti},
+      title = {Sixth-Sense: Self-Supervised Learning of Spatial Awareness of Humans from a Planar Lidar},
+      booktitle={IEEE International Conference on Advanced Robotics and its Social Impacts}, 
+      pages = {---},
+      year = {2026},
+    }
+
+- year: 2026
+  authors: "G. Abbate, E. Tricomi, N. Gierden, A. Giusti, L. Masia, A. Paolillo"
+  title: "User-Tailored Learning to Forecast Walking Modes for Exosuits"
+  venue: "IEEE International Conference on Robotics and Automation"
+  award: ""
+  image: "/assets/images/publications/Abbate_icra_2026.png"
+  pdf: "https://arxiv.org/pdf/2603.15329"
+  video: "https://www.youtube.com/watch?si=MX0ojhgVsVni1aee&v=arcrc17y6m4&feature=youtu.be"
+  code: ""
+  doi: ""
+  bib: |
+    @inproceedings{Abbate:icra:2026,
+      author = {G. Abbate and E. Tricomi and N. Gierden and A. Giusti and L. Masia and A. Paolillo},
+      title = {User-Tailored Learning to Forecast Walking Modes for Exosuits},
+      booktitle={IEEE International Conference on Robotics and Automation}, 
+      pages = {---},
+      year = {2026},
+    }
+
+- year: 2026
+  authors: "D. Frova, M. Landoni, S. Arreghini, A. Paolillo"
+  title: "A Wizard for Kids: A Platform for Improvised Child–Robot Interactions"
+  venue: "ACM/IEEE International Conference on Human-Robot Interaction"
+  award: ""
+  image: "/assets/images/publications/Frova_hri_2026.png"
+  pdf: "https://dl.acm.org/doi/pdf/10.1145/3757279.3788810"
+  video: "https://www.youtube.com/watch?v=SiZG_uMKaVg"
+  code: "https://github.com/idsia-robotics/wizard-for-kids"
+  doi: ""
+  bib: |
+    @inproceedings{Frova:hri:2026,
+      author = {D. Frova and M. Landoni and S. Arreghini and A. Paolillo},
+      title = {A Wizard for Kids: A Platform for Improvised Child–Robot Interactions},
+      booktitle={ACM/IEEE International Conference on Human-Robot Interaction}, 
+      pages = {1308-1312},
+      year = {2026},
+    }
+
+- year: 2025
+  authors: "S. Auddy, A. Paolillo, J. Piater, M. Saveriano"
+  title: "Imitation Learning-based Direct Visual Servoing using the Large Projection Formulation"
+  venue: "Robotics and Autonomous Systems"
+  award: ""
+  pdf: "https://www.sciencedirect.com/science/article/pii/S0921889025000570/pdfft?md5=c9f224b6257cd778f8788ae518e168d8&pid=1-s2.0-S0921889025000570-main.pdf"
+  video: "https://www.youtube.com/watch?v=SiZG_uMKaVg"
+  code: ""
+  doi: "https://doi.org/10.1016/j.robot.2025.104971"
+  bib: |
+   @article{Auddy:ras:2025,
+      title = {Imitation learning-based Direct Visual Servoing using the large projection formulation},
+      journal = {Robotics and Autonomous Systems},
+      pages = {104971},
+      volume = {190},
+      year = {2025},
+      author = {Sayantan Auddy and Antonio Paolillo and Justus Piater and Matteo Saveriano},
+    }
+
+- year: 2024
+  authors: "G. Abbate, A. Giusti, V. Schmuck, O. Celiktutan, A. Paolillo"
+  title: "Self-Supervised Prediction of the Intention to Interact with a Service Robot"
+  venue: "Robotics and Autonomous Systems"
+  award: ""
+  pdf: "https://www.sciencedirect.com/science/article/pii/S0921889023002075/pdfft?md5=6fdfb5989b7eef25e2dda346f2703d8d&pid=1-s2.0-S0921889023002075-main.pdf"
+  video: "https://youtu.be/mdZDIsr5tcU"
+  code: ""
+  doi: "https://doi.org/10.1016/j.robot.2023.104568"
+  bib: |
+    @article{Abbate:ras:2024,
+      author = {G. Abbate and A. Giusti and V. Schmuck and O. Celiktutan and A. Paolillo},
+      title = {Self-Supervised Prediction of the Intention to Interact with a Service Robot},
+      journal = {Robotics and Autonomous Systems},
+      volume = {171},
+      pages = {104568},
+      year = {2024},
+    }
+
+- year: 2023
+  authors: "G. Abbate, A. Giusti, L. Randazzo, A. Paolillo"
+  title: "A mirror therapy system using virtual reality and an actuated exoskeleton for the recovery of hand motor impairments: a study of acceptability, usability, and embodiment"
+  venue: "Scientific Reports"
+  award: ""
+  pdf: "https://rdcu.be/duyTU"
+  video: "https://youtu.be/znBTWJ_E1Bc"
+  code: ""
+  doi: "https://doi.org/10.1038/s41598-023-49571-7"
+  bib: |
+    @article{Abbate:scirep:2023,
+      title={A mirror therapy system using virtual reality and an actuated exoskeleton for the recovery of hand motor impairments: a study of acceptability, usability, and embodiment},
+      author={Abbate, Gabriele and Giusti, Alessandro and Randazzo, Luca and Paolillo, Antonio},
+      journal={Scientific Reports},
+      volume={13},
+      number={1},
+      pages={22881},
+      year={2023},
+      publisher={Nature Publishing Group UK London}
+    }

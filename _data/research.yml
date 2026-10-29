@@ -1,0 +1,64 @@
+# Each research line shown as a card on the Research page.
+# icon: Font Awesome 4 class (e.g. fa-eye, fa-users, fa-wheelchair-alt, fa-child, fa-heartbeat)
+#   used as a placeholder avatar until a real image is provided.
+# image: optional path to a real photo (e.g. /assets/images/research/xxx.jpg) - overrides the icon when set.
+# publications: title only - must exactly match a title in _data/publications.yml, since the link
+#   is auto-generated to that paper's entry on the Publications page.
+# funding: title + agency + optional url (leave url blank to show as plain text, no link)
+#   + optional years (e.g. "2024–2026" or "2025–present")
+
+- title: "Socially Aware Robotics"
+  icon: "fa-eye"
+  image: "/assets/images/research/social_awareness.png"
+  description: "We develop lightweight perception algorithms, built on machine-learning-based sensor fusion, that let robots understand where people are and whether they want to interact with the robot."
+  publications:
+    - title: "Self-Supervised Prediction of the Intention to Interact with a Service Robot"
+    - title: "Sixth-Sense: Self-Supervised Learning of Spatial Awareness of Humans from a Planar Lidar"
+  funding:
+    - title: "SOCIALROB-AWARE"
+      agency: "Eurostars"
+      url: "https://www.eurekanetwork.org/wp-content/uploads/2026/07/participants-in-eurostars-3-projects.pdf"
+      years: "2026–2029"
+    - title: "SERMAS"
+      agency: "Horizon EU"
+      url: "https://cordis.europa.eu/project/id/101070351"
+      years: "2022–2025"
+
+- title: "Assistive Robotics"
+  icon: "fa-wheelchair-alt"
+  image: "/assets/images/research/assistive.png"
+  description: "We design autonomous and semi-autonomous systems, such as hand exoskeletons and powered wheelchairs, that support people with mobility needs in real-world environments."
+  publications:
+    - title: "A mirror therapy system using virtual reality and an actuated exoskeleton for the recovery of hand motor impairments: a study of acceptability, usability, and embodiment"
+    - title: "Towards Real-World Applications with an Autonomous Powered Wheelchair"
+  funding:
+    - title: "GennyZero+"
+      agency: "Innosuisse"
+      url: "https://www.aramis.admin.ch/Grunddaten/?ProjectID=60947"
+      years: "2026–2028"
+    - title: "VRHEM"
+      agency: "Innosuisse"
+      url: "https://www.aramis.admin.ch/Grunddaten/?ProjectID=51064"
+      years: "2020–2022"
+
+- title: "Intuitive Robot Control"
+  icon: "fa-users"
+  image: "/assets/images/research/intuitive_control.png"
+  description: "We study how robots can be easily deployed by everyone, favoring intuitive, efficient, and safe interactions."
+  publications:
+    - title: "Imitation Learning-based Direct Visual Servoing using the Large Projection Formulation"
+    - title: "Enhanced Kinematic Control of Robots Via Large Projection-Based Task Prioritization"
+  funding: []
+
+- title: "Child-Robot Interaction"
+  icon: "fa-child"
+  image: "/assets/images/research/child-robot_interaction.png"
+  description: "We investigate how robots can engage, support, and be trusted by children in real educational settings, where robots must handle improvised interactions."
+  publications:
+    - title: "A Wizard for Kids: A Platform for Improvised Child–Robot Interactions"
+    - title: "Cuteness Under the Skin: Exploring Child-Robot Interaction in Classrooms"
+  funding: 
+    - title: "COHRI"
+      agency: "Hasler Foundation"
+      url: ""
+      years: "2026–2027"

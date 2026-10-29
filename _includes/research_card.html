@@ -1,0 +1,37 @@
+<div class="research-card">
+  <div class="research-card-avatar">
+    {% if include.item.image and include.item.image != "" %}
+    <img src="{{ include.item.image | relative_url }}" alt="">
+    {% else %}
+    <i class="fa {{ include.item.icon }}"></i>
+    {% endif %}
+  </div>
+  <div class="research-card-body">
+    <h2 class="research-card-title">{{ include.item.title }}</h2>
+    <p class="research-card-desc">{{ include.item.description }}</p>
+    {% if include.item.publications and include.item.publications.size > 0 %}
+    <div class="research-card-pubs">
+      <span class="research-card-pubs-label">Key publications</span>
+      <ul>
+        {% for pub in include.item.publications %}
+        <li><a href="{{ '/publications/' | relative_url }}#{{ pub.title | slugify }}">{{ pub.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+    {% if include.item.funding and include.item.funding.size > 0 %}
+    <div class="research-card-funding">
+      <span class="research-card-pubs-label">Funding</span>
+      <ul>
+        {% for grant in include.item.funding %}
+        <li>
+          {% if grant.url and grant.url != "" %}<a href="{{ grant.url }}" target="_blank" rel="noopener noreferrer">{{ grant.title }}</a>{% else %}{{ grant.title }}{% endif %}
+          {% if grant.agency and grant.agency != "" %}<span class="research-card-funding-agency"> — {{ grant.agency }}</span>{% endif %}
+          {% if grant.years and grant.years != "" %}<span class="research-card-funding-years"> ({{ grant.years }})</span>{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  </div>
+</div>

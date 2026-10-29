@@ -1,0 +1,54 @@
+# Most recent first. Each entry:
+#   date:     display date string
+#   tag:      Journal | Conference | Workshop | Award | Funding
+#   image:    optional path to a thumbnail (omit if no asset available)
+#   body:     full original text (Markdown), shown when the card is expanded
+
+
+- date: "Sep. 2026"
+  tag: Journal
+  body: |
+    One paper accepted to the IEEE Robotics and Automation Letters (check out the [publications page](/publications/)).
+
+- date: "Aug. 2026"
+  tag: Journal
+  body: |
+    One paper accepted to the International Journal of Human-Computer Studies (check out the [publications page](/publications/)).
+
+- date: "Jul. 2026"
+  tag: Funding
+  body: |
+    Two projects have been funded by Eurostars and Innosuisse (stay tuned for more information)!
+
+- date: "Jun. 2026"
+  tag: Conference
+  body: |
+    Two papers accepted to HFR 2026 and one to IROS 2026 (check out the [publications page](/publications/)).
+
+- date: "Jun. 2026"
+  tag: Award
+  image: /assets/images/news/Award_2026_ARSO.jpeg
+  body: |
+    Best Paper Award (Robotics Innovation) at the 2026 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO).
+
+    Click on the picture to enlarge.
+
+- date: "Apr. 2026"
+  tag: Conference
+  body: |
+    The paper "Exploring Human-Robot Collaboration: Analysis of Interaction Modalities in Challenging Tasks" by S. Arreghini, C. Iani, A. Giusti, V. Villani, L. Sabattini, A. Paolillo, has been accepted to IFAC WC 2026 (check out the [publications page](/publications/)).
+
+- date: "Jan. 2026"
+  tag: Conference
+  body: |
+    The paper "Sixth-Sense: Self-Supervised Learning of Spatial Awareness of Humans from a Planar Lidar" by S. Arreghini, N. Carlotti, M. Nava, A. Paolillo, A. Giusti, has been accepted to ARSO 2026 (check out the [publications page](/publications/)).
+
+- date: "Jan. 2026"
+  tag: Conference
+  body: |
+    The paper "User-Tailored Learning to Forecast Walking Modes for Exosuits" by G. Abbate, E. Tricomi, N. Gierden, A. Giusti, L. Masia, A. Paolillo, has been accepted to ICRA 2026 (check out the [publications page](/publications/)).
+
+- date: "Dec. 2025"
+  tag: Conference
+  body: |
+    The paper "A Wizard for Kids: A Platform for Improvised Child–Robot Interactions" by D. Frova, M. Landoni, S. Arreghini, and A. Paolillo has been accepted to HRI 2026 (check out the [publications page](/publications/)).

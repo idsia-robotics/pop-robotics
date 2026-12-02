@@ -12,10 +12,10 @@ people:
     alt: Simone Arreghini
     title: Simone Arreghini
     excerpt: 'PhD Student<br/> &nbsp;<br/> <span class="people-social"><a href="https://scholar.google.com/citations?user=ORkRAF0AAAAJ&hl=en&oi=ao" class="people-social-icon" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a><a href="https://ch.linkedin.com/in/simone-arreghini" class="people-social-icon" title="LinkedIn" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a></span>'
-  - image_path: /assets/images/people/placeholder.png
+  - image_path: /assets/images/people/amir.jpeg
     alt: Amir Gamahdrid Iualè
     title: Amir Gamahdrid Iualè
-    excerpt: 'PhD Student<br/> &nbsp;'
+    excerpt: 'PhD Student<br/> &nbsp;<br/> <span class="people-social"><a href="https://scholar.google.com/citations?user=CRnf5P0AAAAJ&hl=en" class="people-social-icon" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a><a href="https://www.linkedin.com/in/amir-gamahdrid-iual%C3%A8-6b3945241/" class="people-social-icon" title="LinkedIn" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a></span>'
 ---
 
 <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
@@ -95,6 +95,11 @@ people:
     aspect-ratio: 1;
     object-fit: cover;
     object-position: top;
+  }
+  /* Amir's photo is portrait and framed tightly: show it whole, filling the sides with its background colour */
+  .feature__item img[src$="amir.jpeg"] {
+    object-fit: contain;
+    background-color: #e1dbd3;
   }
 </style>
 

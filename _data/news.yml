@@ -1,19 +1,19 @@
 # Most recent first. Each entry:
 #   date:     display date string
-#   tag:      Journal | Conference | Workshop | Award | Funding
+#   tag:      Journal | Conference | Workshop | Award | Funding | People
 #   image:    optional path to a thumbnail (omit if no asset available)
 #   body:     full original text (Markdown), shown when the card is expanded
 
 
+- date: "Dec. 2026"
+  tag: People
+  body: |
+    Amir Gamahdrid Iualè joined the group as a PhD student. Welcome, Amir!
+
 - date: "Sep. 2026"
   tag: Journal
   body: |
-    One paper accepted to the IEEE Robotics and Automation Letters (check out the [publications page](/publications/)).
-
-- date: "Aug. 2026"
-  tag: Journal
-  body: |
-    One paper accepted to the International Journal of Human-Computer Studies (check out the [publications page](/publications/)).
+    Two journal papers accepted: one to the IEEE Robotics and Automation Letters and one to the International Journal of Human-Computer Studies (check out the [publications page](/publications/)).
 
 - date: "Jul. 2026"
   tag: Funding
